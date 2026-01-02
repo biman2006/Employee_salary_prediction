@@ -7,8 +7,6 @@ Original file is located at
     https://colab.research.google.com/drive/1t_GaQYdaOYpr7mdbHeeqITCKmzFtu94v
 """
 
-!pip install streamlit
-
 import streamlit as st
 import pandas as pd
 import numpy as np
@@ -114,8 +112,8 @@ print("="*150)
 print("User input:")
 print("="*150)
 
-st.title("Salary Prediction App")
-st.write("Enter the following details to predict salary:")
+print("Salary Prediction App")
+print("Enter the following details to predict salary:")
 
 user_data={}
 
@@ -129,7 +127,6 @@ for cols in cat_cols:
 
 user_df=pd.DataFrame([user_data])
 
-if st.button("Predict Salary"):
    predicted_salary=model.predict(user_df)[0]
-   st.success(f"The predicted salary is: ${predicted_salary:.2f}")
+   print(f"The predicted salary is: ${predicted_salary:.2f}")
 
